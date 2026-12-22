@@ -13,11 +13,6 @@
       "sizes": "any"
     },
     {
-      "src": "/favicon.png",
-      "type": "image/png",
-      "sizes": "16x16"
-    },
-    {
       "src": "/favicon.ico",
       "type": "image/x-icon",
       "sizes": "32x32"
